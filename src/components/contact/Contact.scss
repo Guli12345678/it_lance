@@ -1,0 +1,52 @@
+.contact {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  background-color: #fff;
+  border-radius: 20px;
+  color: #fff;
+
+  h2 {
+    font-size: 28px;
+    text-align: center;
+    color: #00c5de;
+    margin-bottom: 10px;
+  }
+
+  h3 {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #ccc;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    input,
+    textarea {
+      padding: 15px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+    }
+
+    textarea {
+      height: 120px;
+      resize: none;
+    }
+
+    button {
+      padding: 15px;
+      background-color: #00c5de;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  }
+}

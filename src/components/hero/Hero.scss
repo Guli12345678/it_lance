@@ -1,0 +1,92 @@
+.hero {
+  padding-top: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  &__card {
+    max-width: 1055px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-self: center;
+    align-self: center;
+    align-items: center;
+  }
+
+  &__body {
+    width: 90%;
+    h3,
+    h1 {
+      font-size: 64px;
+    }
+    p {
+      color: gray;
+      width: 60%;
+      margin-top: 27px;
+      margin: 20px auto;
+    }
+    h1 {
+      color: #00c5de;
+    }
+  }
+}
+
+@media (max-width: 800px) {
+  .hero {
+    margin: 100px auto;
+
+    &__card {
+      flex-direction: column;
+      align-items: center;
+      img {
+        max-width: 100%;
+      }
+    }
+
+    &__body {
+      width: 100%;
+      text-align: center;
+      h3,
+      h1 {
+        font-size: 48px;
+      }
+      p {
+        width: 80%;
+        margin: 20px auto 0;
+      }
+    }
+
+    .hero__buttons {
+      width: 100%;
+      gap: 20px;
+      justify-content: center;
+    }
+  }
+}
+
+@media (max-width: 500px) {
+  .hero {
+    margin: 80px auto;
+
+    &__body {
+      h3,
+      h1 {
+        font-size: 36px;
+      }
+      p {
+        width: 90%;
+        font-size: 14px;
+      }
+    }
+
+    .hero__buttons {
+      flex-direction: column;
+      height: auto;
+      gap: 16px;
+      button {
+        height: 50px;
+      }
+    }
+  }
+}
